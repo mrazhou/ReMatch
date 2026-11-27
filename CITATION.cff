@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use ReMatch in your research, please cite the KDD paper."
+title: "Relaxed Bipartite Matching with Structural Inertia for Efficient Diffusion"
+authors:
+  - family-names: Zhou
+    given-names: Qing
+  - family-names: Gong
+    given-names: Xiyao
+  - family-names: Wu
+    given-names: Weiming
+  - family-names: Jia
+    given-names: Yuyu
+  - family-names: Gao
+    given-names: Junyu
+  - family-names: Wang
+    given-names: Qi
+doi: 10.1145/3770855.3817743
+year: 2026
+preferred-citation:
+  type: conference-paper
+  title: "Relaxed Bipartite Matching with Structural Inertia for Efficient Diffusion"
+  authors:
+    - family-names: Zhou
+      given-names: Qing
+    - family-names: Gong
+      given-names: Xiyao
+    - family-names: Wu
+      given-names: Weiming
+    - family-names: Jia
+      given-names: Yuyu
+    - family-names: Gao
+      given-names: Junyu
+    - family-names: Wang
+      given-names: Qi
+  conference:
+    name: "Proceedings of the ACM SIGKDD Conference on Knowledge Discovery and Data Mining"
+  year: 2026
+  doi: 10.1145/3770855.3817743

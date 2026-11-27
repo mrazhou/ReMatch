@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rematch"
+version = "0.1.0"
+description = "Training-free diffusion acceleration with relaxed bipartite matching and structural inertia."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "Qing Zhou" },
+  { name = "Xiyao Gong" },
+  { name = "Weiming Wu" },
+  { name = "Yuyu Jia" },
+  { name = "Junyu Gao" },
+  { name = "Qi Wang" }
+]
+dependencies = [
+  "torch>=2.0",
+  "diffusers>=0.35.0",
+  "transformers>=4.52.0",
+  "accelerate>=1.10.0",
+  "numpy>=1.26",
+  "Pillow>=10.0",
+  "safetensors>=0.5"
+]
+
+[project.optional-dependencies]
+benchmark = [
+  "clean-fid==0.1.35",
+  "scipy==1.13.1",
+  "tqdm==4.67.1"
+]
+
+[tool.setuptools.packages.find]
+include = ["rematch*"]

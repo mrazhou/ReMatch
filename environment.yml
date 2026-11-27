@@ -1,0 +1,21 @@
+name: rematch
+channels:
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+      - accelerate==1.10.1
+      - clean-fid==0.1.35
+      - diffusers==0.35.2
+      - numpy==1.26.4
+      - Pillow==10.4.0
+      - protobuf==3.20.3
+      - safetensors==0.5.3
+      - scipy==1.13.1
+      - sentencepiece==0.1.99
+      - torch==2.8.0
+      - torchvision==0.23.0
+      - tqdm==4.67.1
+      - transformers==4.52.0
+      - xformers==0.0.32.post2

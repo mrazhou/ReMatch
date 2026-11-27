@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary outputs
+*.log
+output.txt
+results.txt
+
+# Model, dataset, and experiment artifacts
+cache/
+datasets_cache/
+coco/
+Aesthetic-4K/
+imagenet_val_images/
+val2017/
+annotations_trainval2017.zip
+val2017.zip
+*.tar.gz
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+
+# Generated images and experiment folders
+baseline*/
+generated*/
+mytome*/
+outputs/
+rematch_outputs/
+output*/
+sito*/
+toma*/
+tome*/
+flux_inet/
+
+# Local notebooks and profiling outputs
+.ipynb_checkpoints/
+*.prof
+*.trace
